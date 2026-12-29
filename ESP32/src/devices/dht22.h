@@ -2,7 +2,7 @@
 DHT_Unified dht(DHTPIN, DHTTYPE);
 uint32_t delayMS;
 int samplesTaken = 0;
-int samplesCount = 300;
+int samplesCount = 200;
 
 // current DHT22 readings
 String currentTemperature = "";
